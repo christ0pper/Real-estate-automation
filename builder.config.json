@@ -1,0 +1,6 @@
+{
+  "command": "npm run dev",
+  "serverUrl": "http://192.168.31.139:8080/",
+  "authenticateProxy": false,
+  "commitMode": "commits"
+}
